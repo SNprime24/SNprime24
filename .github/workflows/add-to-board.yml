@@ -1,4 +1,4 @@
-name: Add to board
+name: New issue
 
 on:
   issues:
@@ -18,3 +18,16 @@ jobs:
           project-number: 13
           defaults: Priority=Normal Size=M Status=Backlog
           sprint-tz: Asia/Kolkata
+
+  refine:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: SNprime24/SN-Github-Automation/actions/refine-issue@v2
+        with:
+          claude-token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          model: claude-sonnet-5-5
+          max-turns: 40
