@@ -25,6 +25,8 @@ env:
   CONFIG: profile-config.json
   STATS: assets/data/stats.json
   CARDS: assets/cards
+  # Makes README.md again from the new stats. Leave it empty to skip this step.
+  README_SCRIPT: scripts/generate-readme.js
 
 jobs:
   cards:
@@ -67,9 +69,15 @@ jobs:
             fi
           fi
 
+      # The repo cards link to the top repos in stats.json, so the README can change too.
+      - name: Make the README
+        if: env.README_SCRIPT != ''
+        run: node "$README_SCRIPT"
+
       - name: Commit when the data or a card changed
         run: |
           git add "$STATS" "$CARDS"
+          if [ -n "$README_SCRIPT" ]; then git add README.md; fi
           if git diff --staged --quiet; then
             echo "No change. No commit."
             exit 0

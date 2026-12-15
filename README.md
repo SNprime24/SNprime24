@@ -23,47 +23,22 @@
 
 ## 📊 GitHub Stats
 
-<div align="center">
-
-![Suprit Naik's GitHub stats](https://github-readme-stats.vercel.app/api?username=SNprime24&show_icons=true&theme=tokyonight&hide_border=true)
-![GitHub Streak](https://streak-stats.demolab.com?user=SNprime24&theme=tokyonight&hide_border=true)
-
-</div>
+<p align="center"><a href="https://github.com/SNprime24"><img src="assets/cards/github-full.svg" width="840" alt="Suprit Naik's GitHub contributions as a city"></a></p>
+<p align="center"><img src="assets/cards/github-languages-full.svg" width="840" alt="Suprit Naik's top languages"></p>
 
 ---
 
 ## 🧠 Coding Profiles
 
-<div align="center">
-
-![LeetCode stats for supritnaik100](https://leetcard.jacoblin.cool/supritnaik100?theme=dark&font=Baloo%202&ext=heatmap)
-![Codeforces stats for sncocnew100](https://codeforces-readme-stats.vercel.app/api/card?username=sncocnew100&theme=dark)
-![CodeChef stats for supritnaik100](https://codechef-readme-stats.onrender.com/supritnaik100?v=1)
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-![Suprit Naik's GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=SNprime24&theme=tokyo-night&hide_border=true)
-
-</div>
+<p align="center"><a href="https://leetcode.com/u/supritnaik100/"><img src="assets/cards/leetcode.svg" width="414" alt="LeetCode problems of supritnaik100"></a> <a href="https://leetcode.com/u/supritnaik100/"><img src="assets/cards/leetcode-contest.svg" width="414" alt="LeetCode contests of supritnaik100"></a></p>
+<p align="center"><a href="https://codeforces.com/profile/sncocnew100"><img src="assets/cards/codeforces.svg" width="414" alt="Codeforces rating of sncocnew100"></a> <a href="https://www.codechef.com/users/supritnaik100"><img src="assets/cards/codechef.svg" width="414" alt="CodeChef rating of supritnaik100"></a></p>
 
 ---
 
 ## 📌 Repository Showcase
 
-<div align="center">
-
-| | |
-|---|---|
-| ![Assembler repository card](https://github-readme-stats.vercel.app/api/pin/?username=SNprime24&repo=Assembler&theme=tokyonight&hide_border=true) | ![Language_identification_model repository card](https://github-readme-stats.vercel.app/api/pin/?username=SNprime24&repo=Language_identification_model&theme=tokyonight&hide_border=true) |
-| ![Training_mn repository card](https://github-readme-stats.vercel.app/api/pin/?username=SNprime24&repo=Training_mn&theme=tokyonight&hide_border=true) | ![cpp_oops repository card](https://github-readme-stats.vercel.app/api/pin/?username=SNprime24&repo=cpp_oops&theme=tokyonight&hide_border=true) |
-
-</div>
+<p align="center"><a href="https://github.com/SNprime24/Assembler"><img src="assets/cards/github-repo-1.svg" width="414" alt="Assembler repository"></a> <a href="https://github.com/SNprime24/Language_identification_model"><img src="assets/cards/github-repo-2.svg" width="414" alt="Language_identification_model repository"></a></p>
+<p align="center"><a href="https://github.com/SNprime24/SN-Profile-Cards"><img src="assets/cards/github-repo-3.svg" width="414" alt="SN-Profile-Cards repository"></a> <a href="https://github.com/SNprime24/SN-Github-Automation"><img src="assets/cards/github-repo-4.svg" width="414" alt="SN-Github-Automation repository"></a></p>
 
 ---
 
