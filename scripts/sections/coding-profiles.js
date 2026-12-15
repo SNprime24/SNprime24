@@ -1,4 +1,4 @@
-const { card, row } = require('../lib/cards');
+const { sizedCard, row } = require('../lib/cards');
 
 function buildCodingProfilesSection({ platforms }) {
   const leetcode = `https://leetcode.com/u/${platforms.leetcode.username}/`;
@@ -7,14 +7,10 @@ function buildCodingProfilesSection({ platforms }) {
 
   return `## 🧠 Coding Profiles
 
-${row(
-    card('leetcode.svg', `LeetCode problems of ${platforms.leetcode.username}`, { link: leetcode }),
-    card('leetcode-contest.svg', `LeetCode contests of ${platforms.leetcode.username}`, { link: leetcode }),
-  )}
-${row(
-    card('codeforces.svg', `Codeforces rating of ${platforms.codeforces.username}`, { link: codeforces }),
-    card('codechef.svg', `CodeChef rating of ${platforms.codechef.username}`, { link: codechef }),
-  )}`;
+${row(sizedCard('leetcode', `LeetCode problems of ${platforms.leetcode.username}`, { link: leetcode }))}
+${row(sizedCard('leetcode-contest', `LeetCode contests of ${platforms.leetcode.username}`, { link: leetcode }))}
+${row(sizedCard('codeforces', `Codeforces rating of ${platforms.codeforces.username}`, { link: codeforces }))}
+${row(sizedCard('codechef', `CodeChef rating of ${platforms.codechef.username}`, { link: codechef }))}`;
 }
 
 module.exports = { buildCodingProfilesSection };
