@@ -1,12 +1,11 @@
-function buildGitHubStatsSection({ github, hero, theme }) {
+const { card, row, FULL } = require('../lib/cards');
+
+function buildGitHubStatsSection({ github, hero }) {
+  const profile = `https://github.com/${github.username}`;
   return `## 📊 GitHub Stats
 
-<div align="center">
-
-![${hero.name}'s GitHub stats](https://github-readme-stats.vercel.app/api?username=${github.username}&show_icons=true&theme=${theme}&hide_border=true)
-![GitHub Streak](https://streak-stats.demolab.com?user=${github.username}&theme=${theme}&hide_border=true)
-
-</div>`;
+${row(card('github-full.svg', `${hero.name}'s GitHub contributions as a city`, { width: FULL, link: profile }))}
+${row(card('github-languages-full.svg', `${hero.name}'s top languages`, { width: FULL }))}`;
 }
 
 module.exports = { buildGitHubStatsSection };

@@ -1,31 +1,22 @@
-const { fetchTopRepos } = require('../lib/github-api');
+const { card, row, readStats } = require('../lib/cards');
 
-function pinCard(username, repo, theme) {
-  return `![${repo} repository card](https://github-readme-stats.vercel.app/api/pin/?username=${username}&repo=${repo}&theme=${theme}&hide_border=true)`;
-}
+// The repo cards show the top repos by stars, in the order of topRepos in stats.json.
+// The cards exist for a maximum of 6 repos.
+const MAX_CARDS = 6;
 
-function repoTable(username, repos, theme) {
-  if (repos.length === 0) return '_No repositories to showcase yet._';
-  const cards = repos.map((r) => pinCard(username, r, theme));
+function buildRepoShowcaseSection({ github, repoShowcase }) {
+  const topRepos = readStats()?.platforms?.github?.data?.topRepos ?? [];
+  const count = Math.min(repoShowcase.count || 4, MAX_CARDS, topRepos.length);
+  const cards = topRepos
+    .slice(0, count)
+    .map((repo, i) => card(`github-repo-${i + 1}.svg`, `${repo.name} repository`, { link: `https://github.com/${github.username}/${repo.name}` }));
+
   const rows = [];
-  for (let i = 0; i < cards.length; i += 2) {
-    rows.push(`| ${cards[i]} | ${cards[i + 1] || ''} |`);
-  }
-  return ['| | |', '|---|---|', ...rows].join('\n');
-}
-
-async function buildRepoShowcaseSection({ github, repoShowcase, theme }) {
-  const repos = repoShowcase.repos.length > 0
-    ? repoShowcase.repos
-    : await fetchTopRepos(github.username, repoShowcase.count || 4);
+  for (let i = 0; i < cards.length; i += 2) rows.push(row(...cards.slice(i, i + 2)));
 
   return `## 📌 Repository Showcase
 
-<div align="center">
-
-${repoTable(github.username, repos, theme)}
-
-</div>`;
+${rows.length > 0 ? rows.join('\n') : '_No repositories to showcase yet._'}`;
 }
 
 module.exports = { buildRepoShowcaseSection };
