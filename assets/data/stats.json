@@ -1,0 +1,3006 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-15T18:16:48Z",
+  "platforms": {
+    "leetcode": {
+      "username": "supritnaik100",
+      "fetchedAt": "2026-12-15T18:16:44Z",
+      "stale": false,
+      "data": {
+        "ranking": 21305,
+        "solved": {
+          "all": 1177,
+          "easy": 399,
+          "medium": 672,
+          "hard": 106
+        },
+        "totals": {
+          "all": 4143,
+          "easy": 980,
+          "medium": 2162,
+          "hard": 1001
+        },
+        "recent": [
+          {
+            "title": "Maximum Nesting Depth of the Parentheses",
+            "slug": "maximum-nesting-depth-of-the-parentheses",
+            "difficulty": "Easy",
+            "date": "2026-09-28T13:27:32Z"
+          },
+          {
+            "title": "Reverse Degree of a String",
+            "slug": "reverse-degree-of-a-string",
+            "difficulty": "Easy",
+            "date": "2026-09-20T04:15:20Z"
+          },
+          {
+            "title": "Maximum Number of Non-overlapping Palindrome Substrings",
+            "slug": "maximum-number-of-non-overlapping-palindrome-substrings",
+            "difficulty": "Hard",
+            "date": "2026-09-15T04:38:56Z"
+          },
+          {
+            "title": "Count Commas in Range II",
+            "slug": "count-commas-in-range-ii",
+            "difficulty": "Medium",
+            "date": "2026-09-09T03:51:41Z"
+          },
+          {
+            "title": "Count Commas in Range",
+            "slug": "count-commas-in-range",
+            "difficulty": "Easy",
+            "date": "2026-09-08T18:20:57Z"
+          }
+        ],
+        "contest": {
+          "rating": 1893.44,
+          "globalRanking": 43204,
+          "attended": 76,
+          "topPercentage": 4.95,
+          "badge": "Knight"
+        },
+        "history": [
+          {
+            "name": "Weekly Contest 364",
+            "date": "2023-09-24",
+            "rating": 1529.589,
+            "ranking": 6500
+          },
+          {
+            "name": "Biweekly Contest 131",
+            "date": "2024-05-25",
+            "rating": 1565.475,
+            "ranking": 7549
+          },
+          {
+            "name": "Weekly Contest 399",
+            "date": "2024-05-26",
+            "rating": 1571.719,
+            "ranking": 11479
+          },
+          {
+            "name": "Biweekly Contest 135",
+            "date": "2024-07-20",
+            "rating": 1649.253,
+            "ranking": 1990
+          },
+          {
+            "name": "Weekly Contest 407",
+            "date": "2024-07-21",
+            "rating": 1725.138,
+            "ranking": 1661
+          },
+          {
+            "name": "Weekly Contest 408",
+            "date": "2024-07-28",
+            "rating": 1774.303,
+            "ranking": 2359
+          },
+          {
+            "name": "Biweekly Contest 136",
+            "date": "2024-08-03",
+            "rating": 1780.871,
+            "ranking": 6300
+          },
+          {
+            "name": "Weekly Contest 409",
+            "date": "2024-08-04",
+            "rating": 1760.067,
+            "ranking": 11064
+          },
+          {
+            "name": "Biweekly Contest 137",
+            "date": "2024-08-17",
+            "rating": 1767.107,
+            "ranking": 6054
+          },
+          {
+            "name": "Weekly Contest 411",
+            "date": "2024-08-18",
+            "rating": 1741.158,
+            "ranking": 12635
+          },
+          {
+            "name": "Weekly Contest 412",
+            "date": "2024-08-25",
+            "rating": 1764.577,
+            "ranking": 3958
+          },
+          {
+            "name": "Biweekly Contest 138",
+            "date": "2024-08-31",
+            "rating": 1824.08,
+            "ranking": 1141
+          },
+          {
+            "name": "Weekly Contest 413",
+            "date": "2024-09-01",
+            "rating": 1787.633,
+            "ranking": 15444
+          },
+          {
+            "name": "Weekly Contest 414",
+            "date": "2024-09-08",
+            "rating": 1807.144,
+            "ranking": 3908
+          },
+          {
+            "name": "Biweekly Contest 139",
+            "date": "2024-09-14",
+            "rating": 1782.026,
+            "ranking": 12439
+          },
+          {
+            "name": "Weekly Contest 415",
+            "date": "2024-09-15",
+            "rating": 1770.35,
+            "ranking": 9379
+          },
+          {
+            "name": "Weekly Contest 416",
+            "date": "2024-09-22",
+            "rating": 1758.596,
+            "ranking": 9696
+          },
+          {
+            "name": "Weekly Contest 417",
+            "date": "2024-09-29",
+            "rating": 1818.655,
+            "ranking": 1125
+          },
+          {
+            "name": "Weekly Contest 418",
+            "date": "2024-10-06",
+            "rating": 1824.992,
+            "ranking": 4471
+          },
+          {
+            "name": "Weekly Contest 420",
+            "date": "2024-10-20",
+            "rating": 1873.784,
+            "ranking": 1206
+          },
+          {
+            "name": "Biweekly Contest 142",
+            "date": "2024-10-26",
+            "rating": 1862.922,
+            "ranking": 4996
+          },
+          {
+            "name": "Weekly Contest 421",
+            "date": "2024-10-27",
+            "rating": 1860.791,
+            "ranking": 4419
+          },
+          {
+            "name": "Biweekly Contest 143",
+            "date": "2024-11-09",
+            "rating": 1847.831,
+            "ranking": 5786
+          },
+          {
+            "name": "Weekly Contest 423",
+            "date": "2024-11-10",
+            "rating": 1898.281,
+            "ranking": 934
+          },
+          {
+            "name": "Biweekly Contest 144",
+            "date": "2024-11-23",
+            "rating": 1902.864,
+            "ranking": 2439
+          },
+          {
+            "name": "Biweekly Contest 145",
+            "date": "2024-12-07",
+            "rating": 1887.34,
+            "ranking": 4792
+          },
+          {
+            "name": "Weekly Contest 427",
+            "date": "2024-12-08",
+            "rating": 1864.507,
+            "ranking": 6253
+          },
+          {
+            "name": "Weekly Contest 428",
+            "date": "2024-12-15",
+            "rating": 1878.386,
+            "ranking": 2515
+          },
+          {
+            "name": "Biweekly Contest 146",
+            "date": "2024-12-21",
+            "rating": 1890.031,
+            "ranking": 2634
+          },
+          {
+            "name": "Weekly Contest 429",
+            "date": "2024-12-22",
+            "rating": 1884.496,
+            "ranking": 3990
+          },
+          {
+            "name": "Biweekly Contest 147",
+            "date": "2025-01-04",
+            "rating": 1921.49,
+            "ranking": 952
+          },
+          {
+            "name": "Weekly Contest 431",
+            "date": "2025-01-05",
+            "rating": 1899.169,
+            "ranking": 5596
+          },
+          {
+            "name": "Weekly Contest 432",
+            "date": "2025-01-12",
+            "rating": 1867.574,
+            "ranking": 8690
+          },
+          {
+            "name": "Biweekly Contest 148",
+            "date": "2025-01-18",
+            "rating": 1896.253,
+            "ranking": 1769
+          },
+          {
+            "name": "Weekly Contest 434",
+            "date": "2025-01-26",
+            "rating": 1936.118,
+            "ranking": 1016
+          },
+          {
+            "name": "Biweekly Contest 149",
+            "date": "2025-02-01",
+            "rating": 1954.985,
+            "ranking": 1842
+          },
+          {
+            "name": "Weekly Contest 435",
+            "date": "2025-02-02",
+            "rating": 1990.02,
+            "ranking": 950
+          },
+          {
+            "name": "Weekly Contest 436",
+            "date": "2025-02-09",
+            "rating": 1992.756,
+            "ranking": 2447
+          },
+          {
+            "name": "Biweekly Contest 151",
+            "date": "2025-03-01",
+            "rating": 1995.895,
+            "ranking": 2372
+          },
+          {
+            "name": "Weekly Contest 439",
+            "date": "2025-03-02",
+            "rating": 1985.082,
+            "ranking": 3721
+          },
+          {
+            "name": "Weekly Contest 440",
+            "date": "2025-03-09",
+            "rating": 1983.621,
+            "ranking": 2876
+          },
+          {
+            "name": "Weekly Contest 442",
+            "date": "2025-03-23",
+            "rating": 2019.866,
+            "ranking": 836
+          },
+          {
+            "name": "Biweekly Contest 153",
+            "date": "2025-03-29",
+            "rating": 1968.769,
+            "ranking": 11082
+          },
+          {
+            "name": "Weekly Contest 444",
+            "date": "2025-04-06",
+            "rating": 1930.234,
+            "ranking": 9121
+          },
+          {
+            "name": "Biweekly Contest 154",
+            "date": "2025-04-12",
+            "rating": 1917.918,
+            "ranking": 4696
+          },
+          {
+            "name": "Weekly Contest 445",
+            "date": "2025-04-13",
+            "rating": 1951.307,
+            "ranking": 933
+          },
+          {
+            "name": "Weekly Contest 459",
+            "date": "2025-07-20",
+            "rating": 1929.124,
+            "ranking": 6213
+          },
+          {
+            "name": "Weekly Contest 460",
+            "date": "2025-07-27",
+            "rating": 1926.7,
+            "ranking": 3559
+          },
+          {
+            "name": "Biweekly Contest 162",
+            "date": "2025-08-02",
+            "rating": 1907.67,
+            "ranking": 6539
+          },
+          {
+            "name": "Weekly Contest 461",
+            "date": "2025-08-03",
+            "rating": 1967.315,
+            "ranking": 427
+          },
+          {
+            "name": "Biweekly Contest 163",
+            "date": "2025-08-16",
+            "rating": 1980.609,
+            "ranking": 1771
+          },
+          {
+            "name": "Weekly Contest 463",
+            "date": "2025-08-17",
+            "rating": 2002.45,
+            "ranking": 1163
+          },
+          {
+            "name": "Weekly Contest 464",
+            "date": "2025-08-24",
+            "rating": 1947.022,
+            "ranking": 15817
+          },
+          {
+            "name": "Biweekly Contest 164",
+            "date": "2025-08-30",
+            "rating": 1927.719,
+            "ranking": 6019
+          },
+          {
+            "name": "Weekly Contest 465",
+            "date": "2025-08-31",
+            "rating": 1914.938,
+            "ranking": 4888
+          },
+          {
+            "name": "Weekly Contest 466",
+            "date": "2025-09-07",
+            "rating": 1903.511,
+            "ranking": 5109
+          },
+          {
+            "name": "Biweekly Contest 165",
+            "date": "2025-09-13",
+            "rating": 1938.417,
+            "ranking": 963
+          },
+          {
+            "name": "Weekly Contest 467",
+            "date": "2025-09-14",
+            "rating": 1944.516,
+            "ranking": 2577
+          },
+          {
+            "name": "Weekly Contest 470",
+            "date": "2025-10-05",
+            "rating": 1937.628,
+            "ranking": 3671
+          },
+          {
+            "name": "Biweekly Contest 167",
+            "date": "2025-10-11",
+            "rating": 1944.802,
+            "ranking": 2466
+          },
+          {
+            "name": "Biweekly Contest 168",
+            "date": "2025-10-25",
+            "rating": 1942.805,
+            "ranking": 2999
+          },
+          {
+            "name": "Weekly Contest 475",
+            "date": "2025-11-09",
+            "rating": 1955.358,
+            "ranking": 1980
+          },
+          {
+            "name": "Weekly Contest 476",
+            "date": "2025-11-16",
+            "rating": 1965.359,
+            "ranking": 2066
+          },
+          {
+            "name": "Biweekly Contest 170",
+            "date": "2025-11-22",
+            "rating": 1962.34,
+            "ranking": 2945
+          },
+          {
+            "name": "Weekly Contest 479",
+            "date": "2025-12-07",
+            "rating": 1967.962,
+            "ranking": 2190
+          },
+          {
+            "name": "Weekly Contest 482",
+            "date": "2025-12-28",
+            "rating": 1943.011,
+            "ranking": 6493
+          },
+          {
+            "name": "Weekly Contest 484",
+            "date": "2026-01-11",
+            "rating": 1931.897,
+            "ranking": 5007
+          },
+          {
+            "name": "Weekly Contest 486",
+            "date": "2026-01-25",
+            "rating": 1941.842,
+            "ranking": 3350
+          },
+          {
+            "name": "Biweekly Contest 175",
+            "date": "2026-01-31",
+            "rating": 1959.483,
+            "ranking": 2154
+          },
+          {
+            "name": "Weekly Contest 487",
+            "date": "2026-02-01",
+            "rating": 1962.205,
+            "ranking": 3490
+          },
+          {
+            "name": "Biweekly Contest 177",
+            "date": "2026-02-28",
+            "rating": 1938.842,
+            "ranking": 7626
+          },
+          {
+            "name": "Biweekly Contest 178",
+            "date": "2026-03-14",
+            "rating": 1954.561,
+            "ranking": 2295
+          },
+          {
+            "name": "Weekly Contest 504",
+            "date": "2026-05-31",
+            "rating": 1918.699,
+            "ranking": 9945
+          },
+          {
+            "name": "Weekly Contest 505",
+            "date": "2026-06-07",
+            "rating": 1893.05,
+            "ranking": 8576
+          },
+          {
+            "name": "Biweekly Contest 185",
+            "date": "2026-06-20",
+            "rating": 1893.44,
+            "ranking": 4030
+          }
+        ]
+      }
+    },
+    "codeforces": {
+      "username": "sncocnew100",
+      "fetchedAt": "2026-12-15T18:16:48Z",
+      "stale": false,
+      "data": {
+        "rating": 1525,
+        "maxRating": 1558,
+        "rank": "specialist",
+        "maxRank": "specialist",
+        "contests": 51,
+        "history": [
+          {
+            "contestId": 1994,
+            "name": "Codeforces Round 959 sponsored by NEAR (Div. 1 + Div. 2)",
+            "date": "2024-07-18",
+            "rating": 476,
+            "place": 6179
+          },
+          {
+            "contestId": 1990,
+            "name": "Codeforces Round 960 (Div. 2)",
+            "date": "2024-07-20",
+            "rating": 805,
+            "place": 5741
+          },
+          {
+            "contestId": 1995,
+            "name": "Codeforces Round 961 (Div. 2)",
+            "date": "2024-07-23",
+            "rating": 1024,
+            "place": 6479
+          },
+          {
+            "contestId": 1996,
+            "name": "Codeforces Round 962 (Div. 3)",
+            "date": "2024-07-26",
+            "rating": 1207,
+            "place": 3267
+          },
+          {
+            "contestId": 1991,
+            "name": "Pinely Round 4 (Div. 1 + Div. 2)",
+            "date": "2024-07-28",
+            "rating": 1249,
+            "place": 8509
+          },
+          {
+            "contestId": 1997,
+            "name": "Educational Codeforces Round 168 (Rated for Div. 2)",
+            "date": "2024-07-30",
+            "rating": 1328,
+            "place": 5522
+          },
+          {
+            "contestId": 1993,
+            "name": "Codeforces Round 963 (Div. 2)",
+            "date": "2024-08-04",
+            "rating": 1304,
+            "place": 8065
+          },
+          {
+            "contestId": 1999,
+            "name": "Codeforces Round 964 (Div. 4)",
+            "date": "2024-08-06",
+            "rating": 1337,
+            "place": 3038
+          },
+          {
+            "contestId": 1998,
+            "name": "Codeforces Round 965 (Div. 2)",
+            "date": "2024-08-10",
+            "rating": 1319,
+            "place": 7672
+          },
+          {
+            "contestId": 2002,
+            "name": "EPIC Institute of Technology Round August 2024 (Div. 1 + Div. 2)",
+            "date": "2024-08-11",
+            "rating": 1266,
+            "place": 8542
+          },
+          {
+            "contestId": 2000,
+            "name": "Codeforces Round 966 (Div. 3)",
+            "date": "2024-08-13",
+            "rating": 1218,
+            "place": 12765
+          },
+          {
+            "contestId": 2004,
+            "name": "Educational Codeforces Round 169 (Rated for Div. 2)",
+            "date": "2024-08-15",
+            "rating": 1202,
+            "place": 9832
+          },
+          {
+            "contestId": 2001,
+            "name": "Codeforces Round 967 (Div. 2)",
+            "date": "2024-08-20",
+            "rating": 1242,
+            "place": 5912
+          },
+          {
+            "contestId": 2003,
+            "name": "Codeforces Round 968 (Div. 2)",
+            "date": "2024-08-25",
+            "rating": 1276,
+            "place": 5460
+          },
+          {
+            "contestId": 2008,
+            "name": "Codeforces Round 970 (Div. 3)",
+            "date": "2024-09-01",
+            "rating": 1245,
+            "place": 8610
+          },
+          {
+            "contestId": 2014,
+            "name": "Codeforces Round 974 (Div. 3)",
+            "date": "2024-09-21",
+            "rating": 1334,
+            "place": 1852
+          },
+          {
+            "contestId": 2025,
+            "name": "Educational Codeforces Round 170 (Rated for Div. 2)",
+            "date": "2024-10-14",
+            "rating": 1356,
+            "place": 4452
+          },
+          {
+            "contestId": 2030,
+            "name": "Codeforces Round 979 (Div. 2)",
+            "date": "2024-10-19",
+            "rating": 1339,
+            "place": 5770
+          },
+          {
+            "contestId": 2024,
+            "name": "Codeforces Round 980 (Div. 2)",
+            "date": "2024-10-20",
+            "rating": 1333,
+            "place": 4232
+          },
+          {
+            "contestId": 2036,
+            "name": "Codeforces Round 984 (Div. 3)",
+            "date": "2024-11-02",
+            "rating": 1371,
+            "place": 2270
+          },
+          {
+            "contestId": 2034,
+            "name": "Rayan Programming Contest 2024 - Selection (Codeforces Round 989, Div. 1 + Div. 2)",
+            "date": "2024-11-30",
+            "rating": 1406,
+            "place": 3169
+          },
+          {
+            "contestId": 2042,
+            "name": "Educational Codeforces Round 172 (Rated for Div. 2)",
+            "date": "2024-12-02",
+            "rating": 1400,
+            "place": 3558
+          },
+          {
+            "contestId": 2050,
+            "name": "Codeforces Round 991 (Div. 3)",
+            "date": "2024-12-05",
+            "rating": 1429,
+            "place": 1860
+          },
+          {
+            "contestId": 2040,
+            "name": "Codeforces Round 992 (Div. 2)",
+            "date": "2024-12-08",
+            "rating": 1458,
+            "place": 2496
+          },
+          {
+            "contestId": 2051,
+            "name": "Codeforces Round 995 (Div. 3)",
+            "date": "2024-12-22",
+            "rating": 1543,
+            "place": 620
+          },
+          {
+            "contestId": 2056,
+            "name": "Codeforces Round 997 (Div. 2)",
+            "date": "2025-01-17",
+            "rating": 1558,
+            "place": 2463
+          },
+          {
+            "contestId": 2060,
+            "name": "Codeforces Round 998 (Div. 3)",
+            "date": "2025-01-19",
+            "rating": 1527,
+            "place": 3390
+          },
+          {
+            "contestId": 2059,
+            "name": "Codeforces Round 1002 (Div. 2)",
+            "date": "2025-02-02",
+            "rating": 1473,
+            "place": 6385
+          },
+          {
+            "contestId": 2072,
+            "name": "Codeforces Round 1006 (Div. 3)",
+            "date": "2025-02-25",
+            "rating": 1487,
+            "place": 2199
+          },
+          {
+            "contestId": 2070,
+            "name": "Educational Codeforces Round 175 (Rated for Div. 2)",
+            "date": "2025-02-27",
+            "rating": 1447,
+            "place": 5247
+          },
+          {
+            "contestId": 2078,
+            "name": "Codeforces Round 1008 (Div. 2)",
+            "date": "2025-03-10",
+            "rating": 1428,
+            "place": 4426
+          },
+          {
+            "contestId": 2074,
+            "name": "Codeforces Round 1009 (Div. 3)",
+            "date": "2025-03-11",
+            "rating": 1423,
+            "place": 3472
+          },
+          {
+            "contestId": 2085,
+            "name": "Codeforces Round 1011 (Div. 2)",
+            "date": "2025-03-22",
+            "rating": 1432,
+            "place": 3760
+          },
+          {
+            "contestId": 2090,
+            "name": "Codeforces Round 1012 (Div. 2)",
+            "date": "2025-03-23",
+            "rating": 1445,
+            "place": 1917
+          },
+          {
+            "contestId": 2091,
+            "name": "Codeforces Round 1013 (Div. 3)",
+            "date": "2025-03-25",
+            "rating": 1467,
+            "place": 2116
+          },
+          {
+            "contestId": 2086,
+            "name": "Educational Codeforces Round 177 (Rated for Div. 2)",
+            "date": "2025-04-03",
+            "rating": 1446,
+            "place": 4761
+          },
+          {
+            "contestId": 2084,
+            "name": "Teza Round 1 (Codeforces Round 1015, Div. 1 + Div. 2)",
+            "date": "2025-04-05",
+            "rating": 1490,
+            "place": 2684
+          },
+          {
+            "contestId": 2130,
+            "name": "Codeforces Round 1040 (Div. 2)",
+            "date": "2025-07-31",
+            "rating": 1455,
+            "place": 5058
+          },
+          {
+            "contestId": 2127,
+            "name": "Atto Round 1 (Codeforces Round 1041, Div. 1 + Div. 2)",
+            "date": "2025-08-07",
+            "rating": 1500,
+            "place": 2827
+          },
+          {
+            "contestId": 2131,
+            "name": "Codeforces Round 1042 (Div. 3)",
+            "date": "2025-08-10",
+            "rating": 1426,
+            "place": 7840
+          },
+          {
+            "contestId": 2132,
+            "name": "Codeforces Round 1043 (Div. 3)",
+            "date": "2025-08-21",
+            "rating": 1413,
+            "place": 4516
+          },
+          {
+            "contestId": 2133,
+            "name": "Codeforces Round 1044 (Div. 2)",
+            "date": "2025-08-24",
+            "rating": 1386,
+            "place": 6525
+          },
+          {
+            "contestId": 2134,
+            "name": "Codeforces Round 1045 (Div. 2)",
+            "date": "2025-08-26",
+            "rating": 1398,
+            "place": 4683
+          },
+          {
+            "contestId": 2136,
+            "name": "Codeforces Round 1046 (Div. 2)",
+            "date": "2025-08-28",
+            "rating": 1346,
+            "place": 7370
+          },
+          {
+            "contestId": 2148,
+            "name": "Codeforces Round 1050 (Div. 4)",
+            "date": "2025-09-13",
+            "rating": 1363,
+            "place": 2134
+          },
+          {
+            "contestId": 2143,
+            "name": "Codeforces Round 1051 (Div. 2)",
+            "date": "2025-09-17",
+            "rating": 1385,
+            "place": 3843
+          },
+          {
+            "contestId": 2149,
+            "name": "Codeforces Round 1054 (Div. 3)",
+            "date": "2025-09-25",
+            "rating": 1397,
+            "place": 2766
+          },
+          {
+            "contestId": 2153,
+            "name": "Codeforces Round 1057 (Div. 2)",
+            "date": "2025-10-10",
+            "rating": 1442,
+            "place": 2787
+          },
+          {
+            "contestId": 2162,
+            "name": "Codeforces Round 1059 (Div. 3)",
+            "date": "2025-10-17",
+            "rating": 1453,
+            "place": 2457
+          },
+          {
+            "contestId": 2184,
+            "name": "Codeforces Round 1072 (Div. 3)",
+            "date": "2026-01-12",
+            "rating": 1417,
+            "place": 6026
+          },
+          {
+            "contestId": 2200,
+            "name": "Codeforces Round 1084 (Div. 3)",
+            "date": "2026-02-27",
+            "rating": 1525,
+            "place": 375
+          }
+        ],
+        "solved": {
+          "total": 194,
+          "byDifficulty": [
+            {
+              "difficulty": 800,
+              "count": 72
+            },
+            {
+              "difficulty": 900,
+              "count": 10
+            },
+            {
+              "difficulty": 1000,
+              "count": 14
+            },
+            {
+              "difficulty": 1100,
+              "count": 27
+            },
+            {
+              "difficulty": 1200,
+              "count": 15
+            },
+            {
+              "difficulty": 1300,
+              "count": 15
+            },
+            {
+              "difficulty": 1400,
+              "count": 13
+            },
+            {
+              "difficulty": 1500,
+              "count": 9
+            },
+            {
+              "difficulty": 1600,
+              "count": 11
+            },
+            {
+              "difficulty": 1700,
+              "count": 4
+            },
+            {
+              "difficulty": 1800,
+              "count": 1
+            },
+            {
+              "difficulty": 1900,
+              "count": 3
+            }
+          ]
+        }
+      }
+    },
+    "codechef": {
+      "username": "supritnaik100",
+      "fetchedAt": "2026-12-15T18:16:44Z",
+      "stale": false,
+      "data": {
+        "rating": 1685,
+        "highestRating": 1867,
+        "stars": 3,
+        "division": "Div 2",
+        "globalRank": 8041,
+        "countryRank": 7378,
+        "contests": 61,
+        "problemsSolved": 337,
+        "history": [
+          {
+            "code": "START73D",
+            "name": "Starters 73 Division 4 (Rated)",
+            "date": "2023-01-11",
+            "rating": 960,
+            "place": 10274
+          },
+          {
+            "code": "START74D",
+            "name": "Starters 74 Division 4 (Rated)",
+            "date": "2023-01-18",
+            "rating": 1136,
+            "place": 4551
+          },
+          {
+            "code": "START75D",
+            "name": "Starters 75 Division 4 (Rated)",
+            "date": "2023-01-26",
+            "rating": 1241,
+            "place": 2931
+          },
+          {
+            "code": "START76D",
+            "name": "Starters 76 Division 4 (Rated)",
+            "date": "2023-02-01",
+            "rating": 1281,
+            "place": 5667
+          },
+          {
+            "code": "COOK144D",
+            "name": "February Cook-Off 2023 Division 4 (Rated)",
+            "date": "2023-02-08",
+            "rating": 1324,
+            "place": 4935
+          },
+          {
+            "code": "START80D",
+            "name": "Starters 80 Division 4 (Rated)",
+            "date": "2023-03-08",
+            "rating": 1366,
+            "place": 2680
+          },
+          {
+            "code": "START84D",
+            "name": "Starters 84 Division 4 (Rated)",
+            "date": "2023-04-05",
+            "rating": 1344,
+            "place": 8300
+          },
+          {
+            "code": "START85D",
+            "name": "Starters 85 Division 4 (Rated)",
+            "date": "2023-04-12",
+            "rating": 1409,
+            "place": 148
+          },
+          {
+            "code": "START87D",
+            "name": "Starters 87 Division 4 (Rated)",
+            "date": "2023-04-26",
+            "rating": 1481,
+            "place": 102
+          },
+          {
+            "code": "START88C",
+            "name": "Starters 88 Division 3 (Rated)",
+            "date": "2023-05-03",
+            "rating": 1469,
+            "place": 1884
+          },
+          {
+            "code": "START89C",
+            "name": "Starters 89 Division 3 (Rated)",
+            "date": "2023-05-10",
+            "rating": 1511,
+            "place": 714
+          },
+          {
+            "code": "START90C",
+            "name": "Starters 90 Division 3 (Rated)",
+            "date": "2023-05-17",
+            "rating": 1497,
+            "place": 2084
+          },
+          {
+            "code": "START100C",
+            "name": "Starters 100 Division 3 (Rated)",
+            "date": "2023-09-13",
+            "rating": 1497,
+            "place": 1874
+          },
+          {
+            "code": "START101C",
+            "name": "Starters 101 Division 3 (Rated)",
+            "date": "2023-09-20",
+            "rating": 1542,
+            "place": 411
+          },
+          {
+            "code": "START102C",
+            "name": "Starters 102 Division 3 (Rated)",
+            "date": "2023-09-27",
+            "rating": 1601,
+            "place": 58
+          },
+          {
+            "code": "START103C",
+            "name": "Starters 103 Division 3 (Rated)",
+            "date": "2023-10-11",
+            "rating": 1654,
+            "place": 202
+          },
+          {
+            "code": "START104B",
+            "name": "Starters 104 Division 2 (Rated)",
+            "date": "2023-10-18",
+            "rating": 1665,
+            "place": 670
+          },
+          {
+            "code": "START116B",
+            "name": "Starters 116 Division 2 (Rated)",
+            "date": "2024-01-10",
+            "rating": 1624,
+            "place": 1678
+          },
+          {
+            "code": "START118B",
+            "name": "Starters 118 Division 2 (Rated)",
+            "date": "2024-01-24",
+            "rating": 1603,
+            "place": 1517
+          },
+          {
+            "code": "START120C",
+            "name": "Starters 120 Division 3 (Rated)",
+            "date": "2024-02-07",
+            "rating": 1638,
+            "place": 695
+          },
+          {
+            "code": "START121B",
+            "name": "Starters 121 Division 2 (Rated)",
+            "date": "2024-02-14",
+            "rating": 1667,
+            "place": 718
+          },
+          {
+            "code": "START123B",
+            "name": "Starters 123 Division 2 (Rated)",
+            "date": "2024-02-28",
+            "rating": 1622,
+            "place": 2126
+          },
+          {
+            "code": "START124B",
+            "name": "Starters 124 Division 2 (Rated)",
+            "date": "2024-03-06",
+            "rating": 1601,
+            "place": 2041
+          },
+          {
+            "code": "START126B",
+            "name": "Starters 126 Division 2 (Rated)",
+            "date": "2024-03-20",
+            "rating": 1575,
+            "place": 1819
+          },
+          {
+            "code": "START128C",
+            "name": "Starters 128 Division 3 (Rated)",
+            "date": "2024-04-03",
+            "rating": 1608,
+            "place": 630
+          },
+          {
+            "code": "START133B",
+            "name": "Starters 133 Division 2 (Rated)",
+            "date": "2024-05-08",
+            "rating": 1641,
+            "place": 648
+          },
+          {
+            "code": "START134B",
+            "name": "Starters 134 Division 2 (Rated)",
+            "date": "2024-05-15",
+            "rating": 1616,
+            "place": 1657
+          },
+          {
+            "code": "START135B",
+            "name": "Starters 135 Division 2 (Rated)",
+            "date": "2024-05-22",
+            "rating": 1649,
+            "place": 804
+          },
+          {
+            "code": "START139B",
+            "name": "Starters 139 Division 2 (Rated)",
+            "date": "2024-06-19",
+            "rating": 1679,
+            "place": 995
+          },
+          {
+            "code": "START146B",
+            "name": "Starters 146 Division 2 (Rated till 5 stars)",
+            "date": "2024-08-07",
+            "rating": 1690,
+            "place": 1100
+          },
+          {
+            "code": "START147B",
+            "name": "Starters 147 Division 2 (Rated till 5 stars)",
+            "date": "2024-08-14",
+            "rating": 1699,
+            "place": 1090
+          },
+          {
+            "code": "START149B",
+            "name": "Starters 149 (Rated)",
+            "date": "2024-08-28",
+            "rating": 1732,
+            "place": 471
+          },
+          {
+            "code": "START152B",
+            "name": "Starters 152 (Rated)",
+            "date": "2024-09-18",
+            "rating": 1729,
+            "place": 1477
+          },
+          {
+            "code": "START153B",
+            "name": "Starters 153 (Rated)",
+            "date": "2024-09-25",
+            "rating": 1736,
+            "place": 858
+          },
+          {
+            "code": "START157B",
+            "name": "Starters 157 (Rated)",
+            "date": "2024-10-23",
+            "rating": 1768,
+            "place": 312
+          },
+          {
+            "code": "START159B",
+            "name": "Starters 159 (Rated)",
+            "date": "2024-11-06",
+            "rating": 1793,
+            "place": 374
+          },
+          {
+            "code": "START163B",
+            "name": "Starters 163 (Rated)",
+            "date": "2024-12-04",
+            "rating": 1754,
+            "place": 1170
+          },
+          {
+            "code": "START164B",
+            "name": "Starters 164 (Rated)",
+            "date": "2024-12-11",
+            "rating": 1781,
+            "place": 380
+          },
+          {
+            "code": "START168B",
+            "name": "Starters 168 (Rated)",
+            "date": "2025-01-08",
+            "rating": 1799,
+            "place": 585
+          },
+          {
+            "code": "START170B",
+            "name": "Starters 170 (Rated)",
+            "date": "2025-01-22",
+            "rating": 1803,
+            "place": 731
+          },
+          {
+            "code": "START172B",
+            "name": "Starters 172 (Rated)",
+            "date": "2025-02-05",
+            "rating": 1826,
+            "place": 411
+          },
+          {
+            "code": "START175B",
+            "name": "Starters 175 (Rated)",
+            "date": "2025-02-26",
+            "rating": 1819,
+            "place": 740
+          },
+          {
+            "code": "START177B",
+            "name": "Starters 177 (Rated)",
+            "date": "2025-03-12",
+            "rating": 1831,
+            "place": 455
+          },
+          {
+            "code": "START178B",
+            "name": "Starters 178 (Rated)",
+            "date": "2025-03-19",
+            "rating": 1836,
+            "place": 666
+          },
+          {
+            "code": "START180B",
+            "name": "Starters 180 (Rated)",
+            "date": "2025-04-02",
+            "rating": 1867,
+            "place": 162
+          },
+          {
+            "code": "START197B",
+            "name": " Starters 197 (Rated)",
+            "date": "2025-07-30",
+            "rating": 1857,
+            "place": 688
+          },
+          {
+            "code": "START198B",
+            "name": "Starters 198 (Rated)",
+            "date": "2025-08-06",
+            "rating": 1834,
+            "place": 873
+          },
+          {
+            "code": "START199B",
+            "name": "Starters 199 (Rated)",
+            "date": "2025-08-13",
+            "rating": 1836,
+            "place": 543
+          },
+          {
+            "code": "START220B",
+            "name": "Starters 220 (Rated)",
+            "date": "2026-01-07",
+            "rating": 1809,
+            "place": 576
+          },
+          {
+            "code": "START221B",
+            "name": "Starters 221 (Rated)",
+            "date": "2026-01-14",
+            "rating": 1790,
+            "place": 868
+          },
+          {
+            "code": "START222B",
+            "name": "Starters 222 (Rated)",
+            "date": "2026-01-21",
+            "rating": 1780,
+            "place": 816
+          },
+          {
+            "code": "START224B",
+            "name": "Starters 224 (Rated)",
+            "date": "2026-02-04",
+            "rating": 1772,
+            "place": 822
+          },
+          {
+            "code": "START225B",
+            "name": "Starters 225 (Rated)",
+            "date": "2026-02-11",
+            "rating": 1793,
+            "place": 225
+          },
+          {
+            "code": "START226B",
+            "name": "Starters 226 (Rated)",
+            "date": "2026-02-18",
+            "rating": 1767,
+            "place": 1009
+          },
+          {
+            "code": "START227B",
+            "name": "Starters 227 (Rated)",
+            "date": "2026-02-25",
+            "rating": 1767,
+            "place": 395
+          },
+          {
+            "code": "START229B",
+            "name": "Starters 229 (Rated)",
+            "date": "2026-03-11",
+            "rating": 1746,
+            "place": 996
+          },
+          {
+            "code": "START230B",
+            "name": "Starters 230 (Rated)",
+            "date": "2026-03-18",
+            "rating": 1709,
+            "place": 1247
+          },
+          {
+            "code": "START240B",
+            "name": "Starters 240 (Rated)",
+            "date": "2026-05-27",
+            "rating": 1692,
+            "place": 821
+          },
+          {
+            "code": "START241B",
+            "name": "Starters 241 (Rated)",
+            "date": "2026-06-03",
+            "rating": 1720,
+            "place": 306
+          },
+          {
+            "code": "START242B",
+            "name": "Starters 242 (Rated)",
+            "date": "2026-06-10",
+            "rating": 1722,
+            "place": 604
+          },
+          {
+            "code": "START243B",
+            "name": "Starters 243 (Rated)",
+            "date": "2026-06-17",
+            "rating": 1685,
+            "place": 1128
+          }
+        ]
+      }
+    },
+    "github": {
+      "username": "SNprime24",
+      "fetchedAt": "2026-12-15T18:16:46Z",
+      "stale": false,
+      "data": {
+        "name": "Suprit Naik",
+        "followers": 19,
+        "publicRepos": 22,
+        "totalStars": 4,
+        "totalCommits": 211,
+        "totalPullRequests": 41,
+        "totalIssues": 63,
+        "contributions": {
+          "total": 759,
+          "currentStreak": {
+            "length": 1,
+            "start": "2026-12-15",
+            "end": "2026-12-15"
+          },
+          "longestStreak": {
+            "length": 9,
+            "start": "2025-04-03",
+            "end": "2025-04-11"
+          },
+          "calendar": [
+            {
+              "date": "2025-12-14",
+              "count": 0
+            },
+            {
+              "date": "2025-12-15",
+              "count": 0
+            },
+            {
+              "date": "2025-12-16",
+              "count": 1
+            },
+            {
+              "date": "2025-12-17",
+              "count": 0
+            },
+            {
+              "date": "2025-12-18",
+              "count": 1
+            },
+            {
+              "date": "2025-12-19",
+              "count": 1
+            },
+            {
+              "date": "2025-12-20",
+              "count": 0
+            },
+            {
+              "date": "2025-12-21",
+              "count": 0
+            },
+            {
+              "date": "2025-12-22",
+              "count": 0
+            },
+            {
+              "date": "2025-12-23",
+              "count": 0
+            },
+            {
+              "date": "2025-12-24",
+              "count": 0
+            },
+            {
+              "date": "2025-12-25",
+              "count": 0
+            },
+            {
+              "date": "2025-12-26",
+              "count": 0
+            },
+            {
+              "date": "2025-12-27",
+              "count": 0
+            },
+            {
+              "date": "2025-12-28",
+              "count": 0
+            },
+            {
+              "date": "2025-12-29",
+              "count": 0
+            },
+            {
+              "date": "2025-12-30",
+              "count": 0
+            },
+            {
+              "date": "2025-12-31",
+              "count": 0
+            },
+            {
+              "date": "2026-01-01",
+              "count": 0
+            },
+            {
+              "date": "2026-01-02",
+              "count": 0
+            },
+            {
+              "date": "2026-01-03",
+              "count": 0
+            },
+            {
+              "date": "2026-01-04",
+              "count": 0
+            },
+            {
+              "date": "2026-01-05",
+              "count": 0
+            },
+            {
+              "date": "2026-01-06",
+              "count": 0
+            },
+            {
+              "date": "2026-01-07",
+              "count": 0
+            },
+            {
+              "date": "2026-01-08",
+              "count": 0
+            },
+            {
+              "date": "2026-01-09",
+              "count": 0
+            },
+            {
+              "date": "2026-01-10",
+              "count": 0
+            },
+            {
+              "date": "2026-01-11",
+              "count": 0
+            },
+            {
+              "date": "2026-01-12",
+              "count": 0
+            },
+            {
+              "date": "2026-01-13",
+              "count": 0
+            },
+            {
+              "date": "2026-01-14",
+              "count": 0
+            },
+            {
+              "date": "2026-01-15",
+              "count": 0
+            },
+            {
+              "date": "2026-01-16",
+              "count": 0
+            },
+            {
+              "date": "2026-01-17",
+              "count": 0
+            },
+            {
+              "date": "2026-01-18",
+              "count": 0
+            },
+            {
+              "date": "2026-01-19",
+              "count": 0
+            },
+            {
+              "date": "2026-01-20",
+              "count": 0
+            },
+            {
+              "date": "2026-01-21",
+              "count": 0
+            },
+            {
+              "date": "2026-01-22",
+              "count": 0
+            },
+            {
+              "date": "2026-01-23",
+              "count": 0
+            },
+            {
+              "date": "2026-01-24",
+              "count": 0
+            },
+            {
+              "date": "2026-01-25",
+              "count": 0
+            },
+            {
+              "date": "2026-01-26",
+              "count": 0
+            },
+            {
+              "date": "2026-01-27",
+              "count": 0
+            },
+            {
+              "date": "2026-01-28",
+              "count": 0
+            },
+            {
+              "date": "2026-01-29",
+              "count": 0
+            },
+            {
+              "date": "2026-01-30",
+              "count": 0
+            },
+            {
+              "date": "2026-01-31",
+              "count": 0
+            },
+            {
+              "date": "2026-02-01",
+              "count": 0
+            },
+            {
+              "date": "2026-02-02",
+              "count": 0
+            },
+            {
+              "date": "2026-02-03",
+              "count": 0
+            },
+            {
+              "date": "2026-02-04",
+              "count": 0
+            },
+            {
+              "date": "2026-02-05",
+              "count": 0
+            },
+            {
+              "date": "2026-02-06",
+              "count": 0
+            },
+            {
+              "date": "2026-02-07",
+              "count": 0
+            },
+            {
+              "date": "2026-02-08",
+              "count": 0
+            },
+            {
+              "date": "2026-02-09",
+              "count": 0
+            },
+            {
+              "date": "2026-02-10",
+              "count": 0
+            },
+            {
+              "date": "2026-02-11",
+              "count": 0
+            },
+            {
+              "date": "2026-02-12",
+              "count": 0
+            },
+            {
+              "date": "2026-02-13",
+              "count": 0
+            },
+            {
+              "date": "2026-02-14",
+              "count": 0
+            },
+            {
+              "date": "2026-02-15",
+              "count": 0
+            },
+            {
+              "date": "2026-02-16",
+              "count": 0
+            },
+            {
+              "date": "2026-02-17",
+              "count": 0
+            },
+            {
+              "date": "2026-02-18",
+              "count": 0
+            },
+            {
+              "date": "2026-02-19",
+              "count": 0
+            },
+            {
+              "date": "2026-02-20",
+              "count": 0
+            },
+            {
+              "date": "2026-02-21",
+              "count": 0
+            },
+            {
+              "date": "2026-02-22",
+              "count": 0
+            },
+            {
+              "date": "2026-02-23",
+              "count": 0
+            },
+            {
+              "date": "2026-02-24",
+              "count": 0
+            },
+            {
+              "date": "2026-02-25",
+              "count": 0
+            },
+            {
+              "date": "2026-02-26",
+              "count": 0
+            },
+            {
+              "date": "2026-02-27",
+              "count": 0
+            },
+            {
+              "date": "2026-02-28",
+              "count": 0
+            },
+            {
+              "date": "2026-03-01",
+              "count": 0
+            },
+            {
+              "date": "2026-03-02",
+              "count": 0
+            },
+            {
+              "date": "2026-03-03",
+              "count": 0
+            },
+            {
+              "date": "2026-03-04",
+              "count": 0
+            },
+            {
+              "date": "2026-03-05",
+              "count": 0
+            },
+            {
+              "date": "2026-03-06",
+              "count": 0
+            },
+            {
+              "date": "2026-03-07",
+              "count": 0
+            },
+            {
+              "date": "2026-03-08",
+              "count": 0
+            },
+            {
+              "date": "2026-03-09",
+              "count": 0
+            },
+            {
+              "date": "2026-03-10",
+              "count": 0
+            },
+            {
+              "date": "2026-03-11",
+              "count": 0
+            },
+            {
+              "date": "2026-03-12",
+              "count": 0
+            },
+            {
+              "date": "2026-03-13",
+              "count": 0
+            },
+            {
+              "date": "2026-03-14",
+              "count": 0
+            },
+            {
+              "date": "2026-03-15",
+              "count": 2
+            },
+            {
+              "date": "2026-03-16",
+              "count": 0
+            },
+            {
+              "date": "2026-03-17",
+              "count": 0
+            },
+            {
+              "date": "2026-03-18",
+              "count": 0
+            },
+            {
+              "date": "2026-03-19",
+              "count": 0
+            },
+            {
+              "date": "2026-03-20",
+              "count": 0
+            },
+            {
+              "date": "2026-03-21",
+              "count": 0
+            },
+            {
+              "date": "2026-03-22",
+              "count": 0
+            },
+            {
+              "date": "2026-03-23",
+              "count": 0
+            },
+            {
+              "date": "2026-03-24",
+              "count": 0
+            },
+            {
+              "date": "2026-03-25",
+              "count": 0
+            },
+            {
+              "date": "2026-03-26",
+              "count": 1
+            },
+            {
+              "date": "2026-03-27",
+              "count": 2
+            },
+            {
+              "date": "2026-03-28",
+              "count": 0
+            },
+            {
+              "date": "2026-03-29",
+              "count": 0
+            },
+            {
+              "date": "2026-03-30",
+              "count": 3
+            },
+            {
+              "date": "2026-03-31",
+              "count": 1
+            },
+            {
+              "date": "2026-04-01",
+              "count": 0
+            },
+            {
+              "date": "2026-04-02",
+              "count": 0
+            },
+            {
+              "date": "2026-04-03",
+              "count": 0
+            },
+            {
+              "date": "2026-04-04",
+              "count": 0
+            },
+            {
+              "date": "2026-04-05",
+              "count": 0
+            },
+            {
+              "date": "2026-04-06",
+              "count": 0
+            },
+            {
+              "date": "2026-04-07",
+              "count": 0
+            },
+            {
+              "date": "2026-04-08",
+              "count": 0
+            },
+            {
+              "date": "2026-04-09",
+              "count": 0
+            },
+            {
+              "date": "2026-04-10",
+              "count": 0
+            },
+            {
+              "date": "2026-04-11",
+              "count": 0
+            },
+            {
+              "date": "2026-04-12",
+              "count": 0
+            },
+            {
+              "date": "2026-04-13",
+              "count": 3
+            },
+            {
+              "date": "2026-04-14",
+              "count": 0
+            },
+            {
+              "date": "2026-04-15",
+              "count": 0
+            },
+            {
+              "date": "2026-04-16",
+              "count": 0
+            },
+            {
+              "date": "2026-04-17",
+              "count": 0
+            },
+            {
+              "date": "2026-04-18",
+              "count": 0
+            },
+            {
+              "date": "2026-04-19",
+              "count": 0
+            },
+            {
+              "date": "2026-04-20",
+              "count": 0
+            },
+            {
+              "date": "2026-04-21",
+              "count": 0
+            },
+            {
+              "date": "2026-04-22",
+              "count": 0
+            },
+            {
+              "date": "2026-04-23",
+              "count": 0
+            },
+            {
+              "date": "2026-04-24",
+              "count": 0
+            },
+            {
+              "date": "2026-04-25",
+              "count": 0
+            },
+            {
+              "date": "2026-04-26",
+              "count": 0
+            },
+            {
+              "date": "2026-04-27",
+              "count": 0
+            },
+            {
+              "date": "2026-04-28",
+              "count": 0
+            },
+            {
+              "date": "2026-04-29",
+              "count": 0
+            },
+            {
+              "date": "2026-04-30",
+              "count": 1
+            },
+            {
+              "date": "2026-05-01",
+              "count": 0
+            },
+            {
+              "date": "2026-05-02",
+              "count": 0
+            },
+            {
+              "date": "2026-05-03",
+              "count": 0
+            },
+            {
+              "date": "2026-05-04",
+              "count": 0
+            },
+            {
+              "date": "2026-05-05",
+              "count": 0
+            },
+            {
+              "date": "2026-05-06",
+              "count": 0
+            },
+            {
+              "date": "2026-05-07",
+              "count": 0
+            },
+            {
+              "date": "2026-05-08",
+              "count": 0
+            },
+            {
+              "date": "2026-05-09",
+              "count": 0
+            },
+            {
+              "date": "2026-05-10",
+              "count": 0
+            },
+            {
+              "date": "2026-05-11",
+              "count": 0
+            },
+            {
+              "date": "2026-05-12",
+              "count": 0
+            },
+            {
+              "date": "2026-05-13",
+              "count": 1
+            },
+            {
+              "date": "2026-05-14",
+              "count": 0
+            },
+            {
+              "date": "2026-05-15",
+              "count": 0
+            },
+            {
+              "date": "2026-05-16",
+              "count": 0
+            },
+            {
+              "date": "2026-05-17",
+              "count": 0
+            },
+            {
+              "date": "2026-05-18",
+              "count": 0
+            },
+            {
+              "date": "2026-05-19",
+              "count": 0
+            },
+            {
+              "date": "2026-05-20",
+              "count": 0
+            },
+            {
+              "date": "2026-05-21",
+              "count": 0
+            },
+            {
+              "date": "2026-05-22",
+              "count": 0
+            },
+            {
+              "date": "2026-05-23",
+              "count": 0
+            },
+            {
+              "date": "2026-05-24",
+              "count": 0
+            },
+            {
+              "date": "2026-05-25",
+              "count": 0
+            },
+            {
+              "date": "2026-05-26",
+              "count": 1
+            },
+            {
+              "date": "2026-05-27",
+              "count": 0
+            },
+            {
+              "date": "2026-05-28",
+              "count": 2
+            },
+            {
+              "date": "2026-05-29",
+              "count": 1
+            },
+            {
+              "date": "2026-05-30",
+              "count": 2
+            },
+            {
+              "date": "2026-05-31",
+              "count": 0
+            },
+            {
+              "date": "2026-06-01",
+              "count": 2
+            },
+            {
+              "date": "2026-06-02",
+              "count": 1
+            },
+            {
+              "date": "2026-06-03",
+              "count": 9
+            },
+            {
+              "date": "2026-06-04",
+              "count": 6
+            },
+            {
+              "date": "2026-06-05",
+              "count": 0
+            },
+            {
+              "date": "2026-06-06",
+              "count": 1
+            },
+            {
+              "date": "2026-06-07",
+              "count": 0
+            },
+            {
+              "date": "2026-06-08",
+              "count": 0
+            },
+            {
+              "date": "2026-06-09",
+              "count": 1
+            },
+            {
+              "date": "2026-06-10",
+              "count": 0
+            },
+            {
+              "date": "2026-06-11",
+              "count": 0
+            },
+            {
+              "date": "2026-06-12",
+              "count": 0
+            },
+            {
+              "date": "2026-06-13",
+              "count": 0
+            },
+            {
+              "date": "2026-06-14",
+              "count": 0
+            },
+            {
+              "date": "2026-06-15",
+              "count": 0
+            },
+            {
+              "date": "2026-06-16",
+              "count": 0
+            },
+            {
+              "date": "2026-06-17",
+              "count": 0
+            },
+            {
+              "date": "2026-06-18",
+              "count": 0
+            },
+            {
+              "date": "2026-06-19",
+              "count": 13
+            },
+            {
+              "date": "2026-06-20",
+              "count": 1
+            },
+            {
+              "date": "2026-06-21",
+              "count": 0
+            },
+            {
+              "date": "2026-06-22",
+              "count": 0
+            },
+            {
+              "date": "2026-06-23",
+              "count": 0
+            },
+            {
+              "date": "2026-06-24",
+              "count": 0
+            },
+            {
+              "date": "2026-06-25",
+              "count": 0
+            },
+            {
+              "date": "2026-06-26",
+              "count": 10
+            },
+            {
+              "date": "2026-06-27",
+              "count": 7
+            },
+            {
+              "date": "2026-06-28",
+              "count": 10
+            },
+            {
+              "date": "2026-06-29",
+              "count": 0
+            },
+            {
+              "date": "2026-06-30",
+              "count": 0
+            },
+            {
+              "date": "2026-07-01",
+              "count": 5
+            },
+            {
+              "date": "2026-07-02",
+              "count": 3
+            },
+            {
+              "date": "2026-07-03",
+              "count": 0
+            },
+            {
+              "date": "2026-07-04",
+              "count": 0
+            },
+            {
+              "date": "2026-07-05",
+              "count": 3
+            },
+            {
+              "date": "2026-07-06",
+              "count": 0
+            },
+            {
+              "date": "2026-07-07",
+              "count": 0
+            },
+            {
+              "date": "2026-07-08",
+              "count": 0
+            },
+            {
+              "date": "2026-07-09",
+              "count": 0
+            },
+            {
+              "date": "2026-07-10",
+              "count": 0
+            },
+            {
+              "date": "2026-07-11",
+              "count": 6
+            },
+            {
+              "date": "2026-07-12",
+              "count": 9
+            },
+            {
+              "date": "2026-07-13",
+              "count": 0
+            },
+            {
+              "date": "2026-07-14",
+              "count": 7
+            },
+            {
+              "date": "2026-07-15",
+              "count": 5
+            },
+            {
+              "date": "2026-07-16",
+              "count": 0
+            },
+            {
+              "date": "2026-07-17",
+              "count": 0
+            },
+            {
+              "date": "2026-07-18",
+              "count": 0
+            },
+            {
+              "date": "2026-07-19",
+              "count": 0
+            },
+            {
+              "date": "2026-07-20",
+              "count": 0
+            },
+            {
+              "date": "2026-07-21",
+              "count": 0
+            },
+            {
+              "date": "2026-07-22",
+              "count": 0
+            },
+            {
+              "date": "2026-07-23",
+              "count": 0
+            },
+            {
+              "date": "2026-07-24",
+              "count": 0
+            },
+            {
+              "date": "2026-07-25",
+              "count": 0
+            },
+            {
+              "date": "2026-07-26",
+              "count": 6
+            },
+            {
+              "date": "2026-07-27",
+              "count": 0
+            },
+            {
+              "date": "2026-07-28",
+              "count": 0
+            },
+            {
+              "date": "2026-07-29",
+              "count": 1
+            },
+            {
+              "date": "2026-07-30",
+              "count": 0
+            },
+            {
+              "date": "2026-07-31",
+              "count": 0
+            },
+            {
+              "date": "2026-08-01",
+              "count": 0
+            },
+            {
+              "date": "2026-08-02",
+              "count": 0
+            },
+            {
+              "date": "2026-08-03",
+              "count": 0
+            },
+            {
+              "date": "2026-08-04",
+              "count": 1
+            },
+            {
+              "date": "2026-08-05",
+              "count": 0
+            },
+            {
+              "date": "2026-08-06",
+              "count": 0
+            },
+            {
+              "date": "2026-08-07",
+              "count": 0
+            },
+            {
+              "date": "2026-08-08",
+              "count": 0
+            },
+            {
+              "date": "2026-08-09",
+              "count": 0
+            },
+            {
+              "date": "2026-08-10",
+              "count": 0
+            },
+            {
+              "date": "2026-08-11",
+              "count": 0
+            },
+            {
+              "date": "2026-08-12",
+              "count": 0
+            },
+            {
+              "date": "2026-08-13",
+              "count": 0
+            },
+            {
+              "date": "2026-08-14",
+              "count": 0
+            },
+            {
+              "date": "2026-08-15",
+              "count": 0
+            },
+            {
+              "date": "2026-08-16",
+              "count": 0
+            },
+            {
+              "date": "2026-08-17",
+              "count": 0
+            },
+            {
+              "date": "2026-08-18",
+              "count": 0
+            },
+            {
+              "date": "2026-08-19",
+              "count": 0
+            },
+            {
+              "date": "2026-08-20",
+              "count": 0
+            },
+            {
+              "date": "2026-08-21",
+              "count": 0
+            },
+            {
+              "date": "2026-08-22",
+              "count": 0
+            },
+            {
+              "date": "2026-08-23",
+              "count": 0
+            },
+            {
+              "date": "2026-08-24",
+              "count": 0
+            },
+            {
+              "date": "2026-08-25",
+              "count": 0
+            },
+            {
+              "date": "2026-08-26",
+              "count": 0
+            },
+            {
+              "date": "2026-08-27",
+              "count": 0
+            },
+            {
+              "date": "2026-08-28",
+              "count": 3
+            },
+            {
+              "date": "2026-08-29",
+              "count": 0
+            },
+            {
+              "date": "2026-08-30",
+              "count": 0
+            },
+            {
+              "date": "2026-08-31",
+              "count": 0
+            },
+            {
+              "date": "2026-09-01",
+              "count": 0
+            },
+            {
+              "date": "2026-09-02",
+              "count": 0
+            },
+            {
+              "date": "2026-09-03",
+              "count": 0
+            },
+            {
+              "date": "2026-09-04",
+              "count": 0
+            },
+            {
+              "date": "2026-09-05",
+              "count": 0
+            },
+            {
+              "date": "2026-09-06",
+              "count": 0
+            },
+            {
+              "date": "2026-09-07",
+              "count": 0
+            },
+            {
+              "date": "2026-09-08",
+              "count": 0
+            },
+            {
+              "date": "2026-09-09",
+              "count": 3
+            },
+            {
+              "date": "2026-09-10",
+              "count": 0
+            },
+            {
+              "date": "2026-09-11",
+              "count": 0
+            },
+            {
+              "date": "2026-09-12",
+              "count": 0
+            },
+            {
+              "date": "2026-09-13",
+              "count": 0
+            },
+            {
+              "date": "2026-09-14",
+              "count": 0
+            },
+            {
+              "date": "2026-09-15",
+              "count": 0
+            },
+            {
+              "date": "2026-09-16",
+              "count": 0
+            },
+            {
+              "date": "2026-09-17",
+              "count": 0
+            },
+            {
+              "date": "2026-09-18",
+              "count": 0
+            },
+            {
+              "date": "2026-09-19",
+              "count": 0
+            },
+            {
+              "date": "2026-09-20",
+              "count": 0
+            },
+            {
+              "date": "2026-09-21",
+              "count": 0
+            },
+            {
+              "date": "2026-09-22",
+              "count": 0
+            },
+            {
+              "date": "2026-09-23",
+              "count": 0
+            },
+            {
+              "date": "2026-09-24",
+              "count": 0
+            },
+            {
+              "date": "2026-09-25",
+              "count": 0
+            },
+            {
+              "date": "2026-09-26",
+              "count": 0
+            },
+            {
+              "date": "2026-09-27",
+              "count": 0
+            },
+            {
+              "date": "2026-09-28",
+              "count": 0
+            },
+            {
+              "date": "2026-09-29",
+              "count": 0
+            },
+            {
+              "date": "2026-09-30",
+              "count": 0
+            },
+            {
+              "date": "2026-10-01",
+              "count": 0
+            },
+            {
+              "date": "2026-10-02",
+              "count": 0
+            },
+            {
+              "date": "2026-10-03",
+              "count": 0
+            },
+            {
+              "date": "2026-10-04",
+              "count": 0
+            },
+            {
+              "date": "2026-10-05",
+              "count": 0
+            },
+            {
+              "date": "2026-10-06",
+              "count": 0
+            },
+            {
+              "date": "2026-10-07",
+              "count": 0
+            },
+            {
+              "date": "2026-10-08",
+              "count": 0
+            },
+            {
+              "date": "2026-10-09",
+              "count": 0
+            },
+            {
+              "date": "2026-10-10",
+              "count": 2
+            },
+            {
+              "date": "2026-10-11",
+              "count": 4
+            },
+            {
+              "date": "2026-10-12",
+              "count": 6
+            },
+            {
+              "date": "2026-10-13",
+              "count": 0
+            },
+            {
+              "date": "2026-10-14",
+              "count": 0
+            },
+            {
+              "date": "2026-10-15",
+              "count": 0
+            },
+            {
+              "date": "2026-10-16",
+              "count": 0
+            },
+            {
+              "date": "2026-10-17",
+              "count": 0
+            },
+            {
+              "date": "2026-10-18",
+              "count": 0
+            },
+            {
+              "date": "2026-10-19",
+              "count": 0
+            },
+            {
+              "date": "2026-10-20",
+              "count": 0
+            },
+            {
+              "date": "2026-10-21",
+              "count": 0
+            },
+            {
+              "date": "2026-10-22",
+              "count": 0
+            },
+            {
+              "date": "2026-10-23",
+              "count": 0
+            },
+            {
+              "date": "2026-10-24",
+              "count": 0
+            },
+            {
+              "date": "2026-10-25",
+              "count": 1
+            },
+            {
+              "date": "2026-10-26",
+              "count": 1
+            },
+            {
+              "date": "2026-10-27",
+              "count": 0
+            },
+            {
+              "date": "2026-10-28",
+              "count": 0
+            },
+            {
+              "date": "2026-10-29",
+              "count": 0
+            },
+            {
+              "date": "2026-10-30",
+              "count": 0
+            },
+            {
+              "date": "2026-10-31",
+              "count": 4
+            },
+            {
+              "date": "2026-11-01",
+              "count": 40
+            },
+            {
+              "date": "2026-11-02",
+              "count": 0
+            },
+            {
+              "date": "2026-11-03",
+              "count": 1
+            },
+            {
+              "date": "2026-11-04",
+              "count": 1
+            },
+            {
+              "date": "2026-11-05",
+              "count": 0
+            },
+            {
+              "date": "2026-11-06",
+              "count": 0
+            },
+            {
+              "date": "2026-11-07",
+              "count": 19
+            },
+            {
+              "date": "2026-11-08",
+              "count": 9
+            },
+            {
+              "date": "2026-11-09",
+              "count": 16
+            },
+            {
+              "date": "2026-11-10",
+              "count": 7
+            },
+            {
+              "date": "2026-11-11",
+              "count": 9
+            },
+            {
+              "date": "2026-11-12",
+              "count": 0
+            },
+            {
+              "date": "2026-11-13",
+              "count": 0
+            },
+            {
+              "date": "2026-11-14",
+              "count": 34
+            },
+            {
+              "date": "2026-11-15",
+              "count": 83
+            },
+            {
+              "date": "2026-11-16",
+              "count": 2
+            },
+            {
+              "date": "2026-11-17",
+              "count": 0
+            },
+            {
+              "date": "2026-11-18",
+              "count": 0
+            },
+            {
+              "date": "2026-11-19",
+              "count": 18
+            },
+            {
+              "date": "2026-11-20",
+              "count": 97
+            },
+            {
+              "date": "2026-11-21",
+              "count": 0
+            },
+            {
+              "date": "2026-11-22",
+              "count": 6
+            },
+            {
+              "date": "2026-11-23",
+              "count": 0
+            },
+            {
+              "date": "2026-11-24",
+              "count": 18
+            },
+            {
+              "date": "2026-11-25",
+              "count": 9
+            },
+            {
+              "date": "2026-11-26",
+              "count": 7
+            },
+            {
+              "date": "2026-11-27",
+              "count": 8
+            },
+            {
+              "date": "2026-11-28",
+              "count": 45
+            },
+            {
+              "date": "2026-11-29",
+              "count": 5
+            },
+            {
+              "date": "2026-11-30",
+              "count": 3
+            },
+            {
+              "date": "2026-12-01",
+              "count": 6
+            },
+            {
+              "date": "2026-12-02",
+              "count": 7
+            },
+            {
+              "date": "2026-12-03",
+              "count": 0
+            },
+            {
+              "date": "2026-12-04",
+              "count": 20
+            },
+            {
+              "date": "2026-12-05",
+              "count": 48
+            },
+            {
+              "date": "2026-12-06",
+              "count": 38
+            },
+            {
+              "date": "2026-12-07",
+              "count": 1
+            },
+            {
+              "date": "2026-12-08",
+              "count": 1
+            },
+            {
+              "date": "2026-12-09",
+              "count": 0
+            },
+            {
+              "date": "2026-12-10",
+              "count": 0
+            },
+            {
+              "date": "2026-12-11",
+              "count": 1
+            },
+            {
+              "date": "2026-12-12",
+              "count": 16
+            },
+            {
+              "date": "2026-12-13",
+              "count": 0
+            },
+            {
+              "date": "2026-12-14",
+              "count": 0
+            },
+            {
+              "date": "2026-12-15",
+              "count": 30
+            }
+          ],
+          "years": [
+            {
+              "year": 2022,
+              "total": 4
+            },
+            {
+              "year": 2023,
+              "total": 22
+            },
+            {
+              "year": 2024,
+              "total": 78
+            },
+            {
+              "year": 2025,
+              "total": 216
+            },
+            {
+              "year": 2026,
+              "total": 756
+            }
+          ]
+        },
+        "topRepos": [
+          {
+            "name": "Assembler",
+            "description": "This project is a C++ based converter that translates RISC-V assembly code into its corresponding binary machine code. It supports various instruction types like register, immediate, load, store, branch, and jump types, ensuring efficient assembly to binary conversion.",
+            "stars": 1,
+            "forks": 0,
+            "language": "C++",
+            "languageColor": "#f34b7d"
+          },
+          {
+            "name": "Language_identification_model",
+            "description": "Learned NLP and applied basic components of NLP in language identification",
+            "stars": 1,
+            "forks": 0,
+            "language": "Jupyter Notebook",
+            "languageColor": "#DA5B0B"
+          },
+          {
+            "name": "SN-Profile-Cards",
+            "description": "Self-made SVG stats cards for a GitHub profile README, updated daily by a GitHub Action.",
+            "stars": 0,
+            "forks": 0,
+            "language": "JavaScript",
+            "languageColor": "#f1e05a"
+          },
+          {
+            "name": "SN-Github-Automation",
+            "description": "Shared GitHub Actions workflows and actions that my other repos import, starting with project-board automation.",
+            "stars": 0,
+            "forks": 0,
+            "language": "Shell",
+            "languageColor": "#89e051"
+          },
+          {
+            "name": "cpp_oops",
+            "description": null,
+            "stars": 0,
+            "forks": 0,
+            "language": "C++",
+            "languageColor": "#f34b7d"
+          },
+          {
+            "name": "sup_portfolio",
+            "description": null,
+            "stars": 0,
+            "forks": 0,
+            "language": "HTML",
+            "languageColor": "#e34c26"
+          }
+        ],
+        "languages": [
+          {
+            "name": "Jupyter Notebook",
+            "color": "#DA5B0B",
+            "percent": 50.8
+          },
+          {
+            "name": "JavaScript",
+            "color": "#f1e05a",
+            "percent": 24
+          },
+          {
+            "name": "Python",
+            "color": "#3572A5",
+            "percent": 10
+          },
+          {
+            "name": "C",
+            "color": "#555555",
+            "percent": 5.8
+          },
+          {
+            "name": "CSS",
+            "color": "#663399",
+            "percent": 3
+          },
+          {
+            "name": "Shell",
+            "color": "#89e051",
+            "percent": 2.9
+          },
+          {
+            "name": "C++",
+            "color": "#f34b7d",
+            "percent": 2.8
+          },
+          {
+            "name": "HTML",
+            "color": "#e34c26",
+            "percent": 0.6
+          },
+          {
+            "name": "Dockerfile",
+            "color": "#384d54",
+            "percent": 0
+          },
+          {
+            "name": "PowerShell",
+            "color": "#012456",
+            "percent": 0
+          }
+        ]
+      }
+    }
+  }
+}
