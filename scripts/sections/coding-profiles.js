@@ -1,13 +1,20 @@
+const { card, row } = require('../lib/cards');
+
 function buildCodingProfilesSection({ platforms }) {
+  const leetcode = `https://leetcode.com/u/${platforms.leetcode.username}/`;
+  const codeforces = `https://codeforces.com/profile/${platforms.codeforces.username}`;
+  const codechef = `https://www.codechef.com/users/${platforms.codechef.username}`;
+
   return `## 🧠 Coding Profiles
 
-<div align="center">
-
-![LeetCode stats for ${platforms.leetcode.username}](https://leetcard.jacoblin.cool/${platforms.leetcode.username}?theme=dark&font=Baloo%202&ext=heatmap)
-![Codeforces stats for ${platforms.codeforces.username}](https://codeforces-readme-stats.vercel.app/api/card?username=${platforms.codeforces.username}&theme=dark)
-![CodeChef stats for ${platforms.codechef.username}](https://codechef-readme-stats.onrender.com/${platforms.codechef.username}?v=1)
-
-</div>`;
+${row(
+    card('leetcode.svg', `LeetCode problems of ${platforms.leetcode.username}`, { link: leetcode }),
+    card('leetcode-contest.svg', `LeetCode contests of ${platforms.leetcode.username}`, { link: leetcode }),
+  )}
+${row(
+    card('codeforces.svg', `Codeforces rating of ${platforms.codeforces.username}`, { link: codeforces }),
+    card('codechef.svg', `CodeChef rating of ${platforms.codechef.username}`, { link: codechef }),
+  )}`;
 }
 
 module.exports = { buildCodingProfilesSection };

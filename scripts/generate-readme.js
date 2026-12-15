@@ -9,7 +9,6 @@ const path = require('path');
 const { buildHeroSection } = require('./sections/hero');
 const { buildGitHubStatsSection } = require('./sections/github-stats');
 const { buildCodingProfilesSection } = require('./sections/coding-profiles');
-const { buildActivityGraphSection } = require('./sections/activity-graph');
 const { buildRepoShowcaseSection } = require('./sections/repo-showcase');
 const { buildTechStackSection } = require('./sections/tech-stack');
 
@@ -21,8 +20,7 @@ async function main() {
     buildHeroSection(config),
     buildGitHubStatsSection(config),
     buildCodingProfilesSection(config),
-    buildActivityGraphSection(config),
-    await buildRepoShowcaseSection(config),
+    buildRepoShowcaseSection(config),
     buildTechStackSection(config),
   ];
 
