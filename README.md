@@ -23,17 +23,17 @@
 
 ## 📊 GitHub Stats
 
-<p align="center"><a href="https://github.com/SNprime24"><img src="assets/cards/github-full.svg" width="840" alt="Suprit Naik's GitHub contributions as a city"></a></p>
-<p align="center"><img src="assets/cards/github-languages-full.svg" width="840" alt="Suprit Naik's top languages"></p>
+<p align="center"><a href="https://github.com/SNprime24"><picture><source media="(max-width: 700px)" srcset="assets/cards/github.svg"><img src="assets/cards/github-full.svg" width="840" alt="Suprit Naik's GitHub contributions as a city"></picture></a></p>
+<p align="center"><picture><source media="(max-width: 700px)" srcset="assets/cards/github-languages.svg"><img src="assets/cards/github-languages-full.svg" width="840" alt="Suprit Naik's top languages"></picture></p>
 
 ---
 
 ## 🧠 Coding Profiles
 
-<p align="center"><a href="https://leetcode.com/u/supritnaik100/"><img src="assets/cards/leetcode-full.svg" width="840" alt="LeetCode problems of supritnaik100"></a></p>
-<p align="center"><a href="https://leetcode.com/u/supritnaik100/"><img src="assets/cards/leetcode-contest-full.svg" width="840" alt="LeetCode contests of supritnaik100"></a></p>
-<p align="center"><a href="https://codeforces.com/profile/sncocnew100"><img src="assets/cards/codeforces-full.svg" width="840" alt="Codeforces rating of sncocnew100"></a></p>
-<p align="center"><a href="https://www.codechef.com/users/supritnaik100"><img src="assets/cards/codechef-full.svg" width="840" alt="CodeChef rating of supritnaik100"></a></p>
+<p align="center"><a href="https://leetcode.com/u/supritnaik100/"><picture><source media="(max-width: 700px)" srcset="assets/cards/leetcode.svg"><img src="assets/cards/leetcode-full.svg" width="840" alt="LeetCode problems of supritnaik100"></picture></a></p>
+<p align="center"><a href="https://leetcode.com/u/supritnaik100/"><picture><source media="(max-width: 700px)" srcset="assets/cards/leetcode-contest.svg"><img src="assets/cards/leetcode-contest-full.svg" width="840" alt="LeetCode contests of supritnaik100"></picture></a></p>
+<p align="center"><a href="https://codeforces.com/profile/sncocnew100"><picture><source media="(max-width: 700px)" srcset="assets/cards/codeforces.svg"><img src="assets/cards/codeforces-full.svg" width="840" alt="Codeforces rating of sncocnew100"></picture></a></p>
+<p align="center"><a href="https://www.codechef.com/users/supritnaik100"><picture><source media="(max-width: 700px)" srcset="assets/cards/codechef.svg"><img src="assets/cards/codechef-full.svg" width="840" alt="CodeChef rating of supritnaik100"></picture></a></p>
 
 ---
 
