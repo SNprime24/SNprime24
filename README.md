@@ -30,8 +30,10 @@
 
 ## 🧠 Coding Profiles
 
-<p align="center"><a href="https://leetcode.com/u/supritnaik100/"><img src="assets/cards/leetcode.svg" width="414" alt="LeetCode problems of supritnaik100"></a> <a href="https://leetcode.com/u/supritnaik100/"><img src="assets/cards/leetcode-contest.svg" width="414" alt="LeetCode contests of supritnaik100"></a></p>
-<p align="center"><a href="https://codeforces.com/profile/sncocnew100"><img src="assets/cards/codeforces.svg" width="414" alt="Codeforces rating of sncocnew100"></a> <a href="https://www.codechef.com/users/supritnaik100"><img src="assets/cards/codechef.svg" width="414" alt="CodeChef rating of supritnaik100"></a></p>
+<p align="center"><a href="https://leetcode.com/u/supritnaik100/"><img src="assets/cards/leetcode-full.svg" width="840" alt="LeetCode problems of supritnaik100"></a></p>
+<p align="center"><a href="https://leetcode.com/u/supritnaik100/"><img src="assets/cards/leetcode-contest-full.svg" width="840" alt="LeetCode contests of supritnaik100"></a></p>
+<p align="center"><a href="https://codeforces.com/profile/sncocnew100"><img src="assets/cards/codeforces-full.svg" width="840" alt="Codeforces rating of sncocnew100"></a></p>
+<p align="center"><a href="https://www.codechef.com/users/supritnaik100"><img src="assets/cards/codechef-full.svg" width="840" alt="CodeChef rating of supritnaik100"></a></p>
 
 ---
 
