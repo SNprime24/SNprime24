@@ -1,6 +1,10 @@
 {
   "github": {
-    "username": "SNprime24"
+    "username": "SNprime24",
+    "city": {
+      "views": ["weeks", "months", "years", "days"],
+      "autoSwitch": true
+    }
   },
   "hero": {
     "name": "Suprit Naik",
