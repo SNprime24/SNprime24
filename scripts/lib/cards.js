@@ -14,6 +14,17 @@ function card(file, alt, { width = HALF, link } = {}) {
   return link ? `<a href="${link}">${img}</a>` : img;
 }
 
+// A screen of this width or less shows the half-width card in place of the wide card.
+const PHONE_WIDTH = 700;
+
+// The wide card on a large screen, and the half-width card on a phone.
+// `name` is the card name with no size, for example `codeforces` for codeforces.svg and codeforces-full.svg.
+function sizedCard(name, alt, { link } = {}) {
+  const picture = `<picture><source media="(max-width: ${PHONE_WIDTH}px)" srcset="${CARDS_DIR}/${name}.svg">`
+    + `<img src="${CARDS_DIR}/${name}-full.svg" width="${FULL}" alt="${alt}"></picture>`;
+  return link ? `<a href="${link}">${picture}</a>` : picture;
+}
+
 // One centred row of cards.
 function row(...cards) {
   return `<p align="center">${cards.join(' ')}</p>`;
@@ -28,4 +39,4 @@ function readStats() {
   }
 }
 
-module.exports = { card, row, readStats, HALF, FULL };
+module.exports = { card, sizedCard, row, readStats, HALF, FULL };
