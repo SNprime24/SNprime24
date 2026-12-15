@@ -1,0 +1,80 @@
+name: Profile cards
+
+# Fetches the stats, makes the SVG cards and commits them.
+# The code comes from SNprime24/SN-Profile-Cards at a release tag.
+# Later, this workflow moves to SNprime24/SN-Github-Automation. Keep all settings in `env`.
+
+on:
+  schedule:
+    # 00:30 Asia/Kolkata.
+    - cron: '0 19 * * *'
+  workflow_dispatch: {}
+  push:
+    paths:
+      - .github/workflows/profile-cards.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-cards-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  CARDS_VERSION: v0.1.0
+  CONFIG: profile-config.json
+  STATS: assets/data/stats.json
+  CARDS: assets/cards
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      # Check out the tip of the branch, not the event commit, so that a rerun can push.
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref }}
+
+      - uses: actions/checkout@v7
+        with:
+          repository: SNprime24/SN-Profile-Cards
+          ref: ${{ env.CARDS_VERSION }}
+          path: .profile-cards
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+
+      - name: Fetch the stats
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node .profile-cards/src/fetch.js --config "$CONFIG" --out "$STATS"
+
+      - name: Make the cards
+        run: |
+          theme=$(jq -r '.theme // "tokyonight"' "$CONFIG")
+          node .profile-cards/src/render.js --stats "$STATS" --config "$CONFIG" --theme "$theme" --out "$CARDS"
+
+      # Each run writes new times to stats.json. When only the times changed, keep the old file.
+      - name: Keep stats.json when only the times changed
+        run: |
+          if git cat-file -e "HEAD:$STATS" 2>/dev/null; then
+            strip='del(.generatedAt) | .platforms |= map_values(del(.fetchedAt))'
+            if [ "$(git show "HEAD:$STATS" | jq -S "$strip")" = "$(jq -S "$strip" "$STATS")" ]; then
+              git checkout -- "$STATS"
+              echo "Only the times changed in $STATS."
+            fi
+          fi
+
+      - name: Commit when the data or a card changed
+        run: |
+          git add "$STATS" "$CARDS"
+          if git diff --staged --quiet; then
+            echo "No change. No commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update the profile cards"
+          git push
