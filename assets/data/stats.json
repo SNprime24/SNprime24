@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T00:50:53Z",
+  "generatedAt": "2026-12-17T22:43:40Z",
   "platforms": {
     "leetcode": {
       "username": "supritnaik100",
-      "fetchedAt": "2026-12-17T00:50:49Z",
+      "fetchedAt": "2026-12-17T22:43:36Z",
       "stale": false,
       "data": {
-        "ranking": 21318,
+        "ranking": 21337,
         "solved": {
           "all": 1177,
           "easy": 399,
@@ -515,7 +515,7 @@
     },
     "codeforces": {
       "username": "sncocnew100",
-      "fetchedAt": "2026-12-17T00:50:53Z",
+      "fetchedAt": "2026-12-17T22:43:40Z",
       "stale": false,
       "data": {
         "rating": 1525,
@@ -939,7 +939,7 @@
     },
     "codechef": {
       "username": "supritnaik100",
-      "fetchedAt": "2026-12-17T00:50:49Z",
+      "fetchedAt": "2026-12-17T22:43:36Z",
       "stale": false,
       "data": {
         "rating": 1685,
@@ -1383,22 +1383,22 @@
     },
     "github": {
       "username": "SNprime24",
-      "fetchedAt": "2026-12-17T00:50:51Z",
+      "fetchedAt": "2026-12-17T22:43:38Z",
       "stale": false,
       "data": {
         "name": "Suprit Naik",
         "followers": 19,
         "publicRepos": 22,
-        "totalStars": 4,
+        "totalStars": 5,
         "totalCommits": 224,
         "totalPullRequests": 46,
-        "totalIssues": 64,
+        "totalIssues": 65,
         "contributions": {
-          "total": 784,
+          "total": 785,
           "currentStreak": {
-            "length": 2,
+            "length": 3,
             "start": "2026-12-15",
-            "end": "2026-12-16"
+            "end": "2026-12-17"
           },
           "longestStreak": {
             "length": 9,
@@ -2880,7 +2880,7 @@
             },
             {
               "date": "2026-12-17",
-              "count": 0
+              "count": 1
             }
           ],
           "years": [
@@ -2902,11 +2902,19 @@
             },
             {
               "year": 2026,
-              "total": 781
+              "total": 782
             }
           ]
         },
         "topRepos": [
+          {
+            "name": "SN-Profile-Cards",
+            "description": "Self-made SVG stats cards for a GitHub profile README, updated daily by a GitHub Action.",
+            "stars": 1,
+            "forks": 0,
+            "language": "JavaScript",
+            "languageColor": "#f1e05a"
+          },
           {
             "name": "Assembler",
             "description": "This project is a C++ based converter that translates RISC-V assembly code into its corresponding binary machine code. It supports various instruction types like register, immediate, load, store, branch, and jump types, ensuring efficient assembly to binary conversion.",
@@ -2922,14 +2930,6 @@
             "forks": 0,
             "language": "Jupyter Notebook",
             "languageColor": "#DA5B0B"
-          },
-          {
-            "name": "SN-Profile-Cards",
-            "description": "Self-made SVG stats cards for a GitHub profile README, updated daily by a GitHub Action.",
-            "stars": 0,
-            "forks": 0,
-            "language": "JavaScript",
-            "languageColor": "#f1e05a"
           },
           {
             "name": "SN-Github-Automation",

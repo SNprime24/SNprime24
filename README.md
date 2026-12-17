@@ -39,8 +39,8 @@
 
 ## 📌 Repository Showcase
 
-<p align="center"><a href="https://github.com/SNprime24/Assembler"><img src="assets/cards/github-repo-1.svg" width="414" alt="Assembler repository"></a> <a href="https://github.com/SNprime24/Language_identification_model"><img src="assets/cards/github-repo-2.svg" width="414" alt="Language_identification_model repository"></a></p>
-<p align="center"><a href="https://github.com/SNprime24/SN-Profile-Cards"><img src="assets/cards/github-repo-3.svg" width="414" alt="SN-Profile-Cards repository"></a> <a href="https://github.com/SNprime24/SN-Github-Automation"><img src="assets/cards/github-repo-4.svg" width="414" alt="SN-Github-Automation repository"></a></p>
+<p align="center"><a href="https://github.com/SNprime24/SN-Profile-Cards"><img src="assets/cards/github-repo-1.svg" width="414" alt="SN-Profile-Cards repository"></a> <a href="https://github.com/SNprime24/Assembler"><img src="assets/cards/github-repo-2.svg" width="414" alt="Assembler repository"></a></p>
+<p align="center"><a href="https://github.com/SNprime24/Language_identification_model"><img src="assets/cards/github-repo-3.svg" width="414" alt="Language_identification_model repository"></a> <a href="https://github.com/SNprime24/SN-Github-Automation"><img src="assets/cards/github-repo-4.svg" width="414" alt="SN-Github-Automation repository"></a></p>
 
 ---
 
